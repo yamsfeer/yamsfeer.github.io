@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420">
+  <style>
+    .box { fill: #faf7f0; stroke: #c9b99a; stroke-width: 1.5; rx: 10; }
+    .label { font-family: -apple-system, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 17px; fill: #3a342a; text-anchor: middle; }
+    .sub { font-family: -apple-system, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 13px; fill: #8a8172; text-anchor: middle; }
+    .arrow { stroke: #b3a68d; stroke-width: 1.5; fill: none; marker-end: url(#arrowhead); }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#b3a68d"/>
+    </marker>
+  </defs>
+
+  <rect class="box" x="80" y="16" width="400" height="60"/>
+  <text class="label" x="280" y="42">vault</text>
+  <text class="sub" x="280" y="62">笔记 + 原图（PNG / GIF / SVG）</text>
+
+  <line class="arrow" x1="280" y1="76" x2="280" y2="104"/>
+
+  <rect class="box" x="80" y="108" width="400" height="60"/>
+  <text class="label" x="280" y="134">blog images</text>
+  <text class="sub" x="280" y="154">PNG/JPEG → WebP，GIF → MP4</text>
+
+  <line class="arrow" x1="280" y1="168" x2="280" y2="196"/>
+
+  <rect class="box" x="80" y="200" width="400" height="60"/>
+  <text class="label" x="280" y="226">posts/assets/&lt;slug&gt;/</text>
+  <text class="sub" x="280" y="246">复制图片，改写正文路径</text>
+
+  <line class="arrow" x1="280" y1="260" x2="280" y2="288"/>
+
+  <rect class="box" x="80" y="292" width="400" height="60"/>
+  <text class="label" x="280" y="318">build.js</text>
+  <text class="sub" x="280" y="338">复制到 _site/assets</text>
+
+  <line class="arrow" x1="280" y1="352" x2="280" y2="380"/>
+
+  <rect class="box" x="80" y="384" width="400" height="34" fill="#f2ede2"/>
+  <text class="label" x="280" y="406">GitHub Pages</text>
+</svg>
