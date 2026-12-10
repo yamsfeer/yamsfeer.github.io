@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240">
+  <style>
+    .box { fill: #faf7f0; stroke: #c9b99a; stroke-width: 1.5; rx: 8; }
+    .label { font-family: -apple-system, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 14px; fill: #3a342a; text-anchor: middle; }
+    .sub { font-family: -apple-system, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 11px; fill: #8a8172; text-anchor: middle; }
+    .arrow { stroke: #b3a68d; stroke-width: 1.5; fill: none; marker-end: url(#arrowhead); }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#b3a68d"/>
+    </marker>
+  </defs>
+
+  <rect class="box" x="20" y="80" width="150" height="70"/>
+  <text class="label" x="95" y="110">vault</text>
+  <text class="sub" x="95" y="130">笔记 + 原图</text>
+
+  <rect class="box" x="215" y="80" width="150" height="70"/>
+  <text class="label" x="290" y="105">blog images</text>
+  <text class="sub" x="290" y="123">PNG/JPEG → WebP</text>
+  <text class="sub" x="290" y="138">GIF → MP4</text>
+
+  <rect class="box" x="410" y="80" width="150" height="70"/>
+  <text class="label" x="485" y="110">posts/assets</text>
+  <text class="sub" x="485" y="130">复制 + 改路径</text>
+
+  <rect class="box" x="605" y="80" width="120" height="70"/>
+  <text class="label" x="665" y="110">build.js</text>
+  <text class="sub" x="665" y="130">复制到 _site</text>
+
+  <rect class="box" x="760" y="80" width="100" height="70"/>
+  <text class="label" x="810" y="110">Pages</text>
+  <text class="sub" x="810" y="130">线上</text>
+
+  <line class="arrow" x1="170" y1="115" x2="210" y2="115"/>
+  <line class="arrow" x1="365" y1="115" x2="405" y2="115"/>
+  <line class="arrow" x1="560" y1="115" x2="600" y2="115"/>
+  <line class="arrow" x1="725" y1="115" x2="755" y2="115"/>
+
+  <text class="sub" x="440" y="200">文章里的相对路径 → assets/&lt;slug&gt;/&lt;name&gt;</text>
+</svg>

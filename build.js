@@ -223,6 +223,13 @@ async function build() {
   }
   copyDir(path.join(TEMPLATE_DIR, 'css'), path.join(OUTPUT_DIR, 'css'));
 
+  // 复制文章图片（posts/assets → _site/assets）
+  const assetsSrc = path.join(POSTS_DIR, 'assets');
+  if (fs.existsSync(assetsSrc)) {
+    copyDir(assetsSrc, path.join(OUTPUT_DIR, 'assets'));
+    console.log('  复制 posts/assets');
+  }
+
   console.log(`\n构建完成。输出目录: _site/ (${posts.length} 篇文章)`);
 }
 

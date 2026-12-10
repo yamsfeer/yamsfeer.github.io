@@ -113,7 +113,8 @@ body {
   text-rendering: optimizeLegibility;
   overflow-x: hidden;
 }
-img, svg { display: block; max-width: 100%; }
+img, svg { display: block; max-width: 100%; height: auto; }
+video { display: block; max-width: 100%; height: auto; margin: 1.2em 0; border-radius: 6px; }
 a { color: var(--fg-2); text-decoration: none; }
 a:hover { color: var(--accent); }
 button { font: inherit; cursor: pointer; }
